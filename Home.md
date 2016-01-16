@@ -30,7 +30,7 @@ SOFTWARE DESCRIPTION
 
 All functionality is based on Timer1 and change interrupt.
 
-Change interrupt of pin D3 is used to interrupt when FatShark coggles PPM 
+Change interrupt of pin D3 is used to interrupt when FatShark goggles PPM 
 signal changes value. When the interrupt happens, the interrupt routine
 checks if the signal was going up or down, and records the Timer1 value of 
 the event. The main loop does the calculation of signal times etc.
