@@ -1,0 +1,1 @@
+Please see the license in [HERE](https://github.com/jpajala/ppm-mixer/blob/master/LICENSE.txt).
