@@ -2,20 +2,16 @@
 
 This Arduino software is intended to mix two ppm streams into one.
 
-**Input 1** is an old Graupner MC-12 35MHZ radio, 35MHz radio part disabled and 
-        FrSky 2.4GHz module installed. Graupner Radio output is an inverted PPM signal, channels 1..7
-**Input 2** is FatShark goggles. Fatshark goggles gives head tracking signal in channels 5..7, 
-          other channes have middle value
+* **Input 1** is an old Graupner MC-12 35MHZ radio, 35MHz radio part disabled and FrSky 2.4GHz module installed. Graupner Radio output is an inverted PPM signal, channels 1..7
+* **Input 2** is FatShark goggles. Fatshark goggles gives head tracking signal in channels 5..7, other channes have middle value
 
-**Output** is connected to FrSky DHT TX Module's ppm input.
+* **Output** is connected to FrSky DHT TX Module's ppm input.
 
 ##Mixer rules
 
-If Input 1 is missing no output is generated
-If Input 2 is missing, Input 1 is used as output (channel 8 value in the 
-middle)
-If both Inputs are present, then output is as Input 1 except Input 
-2 overrides it in channels 6..8
+* If Input 1 is missing no output is generated
+* If Input 2 is missing, Input 1 is used as output (channel 8 value in the middle)
+* If both Inputs are present, then output is as Input 1 except Input 2 overrides it in channels 6..8
 
 ##Arduino Hardware
 
