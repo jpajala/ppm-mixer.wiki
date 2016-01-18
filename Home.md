@@ -16,9 +16,9 @@ This Arduino software is intended to mix two ppm streams into one.
 ##Arduino Hardware
 
 HW to run this software is Arduino Pro Mini 16MHz 5V.
-Input 1 connected to D8
-Input 2 connected to D3
-Output connected to D9
+* Input 1 connected to D8
+* Input 2 connected to D3
+* Output connected to D9
 
 
 ##SOFTWARE DESCRIPTION
