@@ -29,7 +29,7 @@ Change interrupt of pin D3 is used to interrupt when FatShark goggles PPM
 signal changes value. When the interrupt happens, the interrupt routine
 checks if the signal was going up or down, and records the Timer1 value of 
 the event. The main loop does the calculation of signal times etc.
-NOTE: Only one interrupt is used to make sure there are no multiple interrupt 
+**NOTE**: Only one interrupt is used to make sure there are no multiple interrupt 
 requests simultaneously, which would ruin the timing.
 
 Input Capture module is used to precisely record PPM stream outputted by the
